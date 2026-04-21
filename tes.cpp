@@ -11,7 +11,8 @@ class Mahasiswa {
         // Fungsi (method) untuk menampilkan data mahasiswa ke layar
         void printData() {
             cout << "NIM: " << nim << endl;     // Menampilkan isi variabel nim
-            
+            cout << "Nama: " << nama << endl;   // Menampilkan isi variabel nama
+           
         }   
 };
 
