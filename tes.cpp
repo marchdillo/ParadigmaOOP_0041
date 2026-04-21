@@ -16,3 +16,9 @@ class Mahasiswa {
         }   
 };
 
+int main() {
+    // Instansiasi objek: membuat objek 'mhs1' berdasarkan class Mahasiswa
+    Mahasiswa mhs1;
+
+    
+}
