@@ -25,5 +25,8 @@ int main() {
     mhs1.nama = "Joko Susilo";   // Memberikan nilai string pada nama
     mhs1.nilai = 75.5;           // Memberikan nilai float pada variabel nilai
 
+    // Memanggil method printData untuk menampilkan hasil input ke terminal
+    mhs1.printData();
     
+   
 }
