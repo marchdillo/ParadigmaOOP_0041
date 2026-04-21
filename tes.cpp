@@ -4,6 +4,8 @@ using namespace std; // Menggunakan namespace standar agar tidak perlu menulis s
 // Mendefinisikan class Mahasiswa sebagai blueprint untuk objek mahasiswa
 class Mahasiswa {
     public: // Access modifier agar member di bawahnya bisa diakses dari luar class
+        int nim;      // Variabel untuk menyimpan Nomor Induk Mahasiswa dalam bentuk integer
+        
         
 };
 
