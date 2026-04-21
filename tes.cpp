@@ -12,7 +12,7 @@ class Mahasiswa {
         void printData() {
             cout << "NIM: " << nim << endl;     // Menampilkan isi variabel nim
             cout << "Nama: " << nama << endl;   // Menampilkan isi variabel nama
-           
+            cout << "Nilai: " << nilai << endl; // Menampilkan isi variabel nilai
         }   
 };
 
