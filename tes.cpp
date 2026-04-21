@@ -20,5 +20,10 @@ int main() {
     // Instansiasi objek: membuat objek 'mhs1' berdasarkan class Mahasiswa
     Mahasiswa mhs1;
 
+    // Mengisi data (attribute) ke dalam objek mhs1
+    mhs1.nim = 111;              // Memberikan nilai 111 pada nim
+    mhs1.nama = "Joko Susilo";   // Memberikan nilai string pada nama
+    mhs1.nilai = 75.5;           // Memberikan nilai float pada variabel nilai
+
     
 }
