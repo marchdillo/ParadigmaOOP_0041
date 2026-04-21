@@ -8,6 +8,9 @@ class Mahasiswa {
         string nama;  // Variabel untuk menyimpan nama mahasiswa dalam bentuk teks
         float nilai;  // Variabel untuk menyimpan nilai mahasiswa dalam bentuk bilangan desimal
 
-        
+        // Fungsi (method) untuk menampilkan data mahasiswa ke layar
+        void printData() {
+            
+        }   
 };
 
