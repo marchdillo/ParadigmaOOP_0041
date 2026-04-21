@@ -5,6 +5,7 @@ using namespace std; // Menggunakan namespace standar agar tidak perlu menulis s
 class Mahasiswa {
     public: // Access modifier agar member di bawahnya bisa diakses dari luar class
         int nim;      // Variabel untuk menyimpan Nomor Induk Mahasiswa dalam bentuk integer
+        string nama;  // Variabel untuk menyimpan nama mahasiswa dalam bentuk teks
         
         
 };
